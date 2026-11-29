@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-19T08:28:41.770188+00:00",
-      "now_playing": {
-        "title": "Costa del Soul",
-        "artist": "Eric Marienthal",
-        "album": "It's Love",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2734ee1c7b6b1f3b5626f47df90"
-      },
-      "top_tracks": [
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Arctic Monkeys",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-19T17:34:17.964633+00:00",
       "now_playing": {
         "title": "Blue Water",
@@ -1689,6 +1631,64 @@
         "artist": "Maroon 5",
         "album": "Songs About Jane: 10th Anniversary Edition",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27392f2d790c6a97b195f66d51e"
+      },
+      "top_tracks": [
+        {
+          "name": "Hurricane",
+          "artist": "I Prevail",
+          "ms": 223173
+        },
+        {
+          "name": "My Medicine - Single Version",
+          "artist": "The Pretty Reckless",
+          "ms": 193986
+        },
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "Festival De Ritmo",
+          "artist": "Dave Weckl, Eric Marienthal",
+          "ms": 290533
+        },
+        {
+          "name": "Hush",
+          "artist": "Muse, Ellie Goulding",
+          "ms": 235743
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Royal Blood",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T02:47:03.515333+00:00",
+      "now_playing": {
+        "title": "Gangsta's Paradise",
+        "artist": "Coolio, L.V.",
+        "album": "Gangsta's Paradise",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2737438996f6fe67c59d75d4e43"
       },
       "top_tracks": [
         {
