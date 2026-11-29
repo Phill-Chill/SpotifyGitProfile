@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-20T00:16:56.429885+00:00",
-      "now_playing": {
-        "title": "Blue Water",
-        "artist": "Eric Marienthal",
-        "album": "Just Around The Corner",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b273cc9418bbab2245dc7a6bcd40"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Arctic Monkeys",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-20T07:36:39.412335+00:00",
       "now_playing": {
         "title": "Cinnamon (feat. Albert Hammond Jr)",
@@ -1689,6 +1631,64 @@
         "artist": "LEAP",
         "album": "Dark Habits",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27326a6c0e6ea4e0e3f9b510889"
+      },
+      "top_tracks": [
+        {
+          "name": "Hurricane",
+          "artist": "I Prevail",
+          "ms": 223173
+        },
+        {
+          "name": "My Medicine - Single Version",
+          "artist": "The Pretty Reckless",
+          "ms": 193986
+        },
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "Festival De Ritmo",
+          "artist": "Dave Weckl, Eric Marienthal",
+          "ms": 290533
+        },
+        {
+          "name": "Hush",
+          "artist": "Muse, Ellie Goulding",
+          "ms": 235743
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Royal Blood",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-29T19:29:45.419065+00:00",
+      "now_playing": {
+        "title": "We Don't Wanna Talk",
+        "artist": "Friday Pilots Club",
+        "album": "Nowhere",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2737374225d607f66c2c9488c64"
       },
       "top_tracks": [
         {
