@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-20T22:57:11.714470+00:00",
-      "now_playing": {
-        "title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
-        "artist": "USHER, Pitbull",
-        "album": "Raymond v Raymond (Expanded Edition)",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27386b0c9728ad3ed338eaeea79"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Royal Blood",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-21T03:49:12.990664+00:00",
       "now_playing": {
         "title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
@@ -1736,6 +1678,64 @@
         },
         {
           "name": "Royal Blood",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T23:59:37.499708+00:00",
+      "now_playing": {
+        "title": "HandClap",
+        "artist": "Fitz and The Tantrums",
+        "album": "Fitz and The Tantrums",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b27358c4833cc8b1a3d6e4890940"
+      },
+      "top_tracks": [
+        {
+          "name": "Hurricane",
+          "artist": "I Prevail",
+          "ms": 223173
+        },
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "My Medicine - Single Version",
+          "artist": "The Pretty Reckless",
+          "ms": 193986
+        },
+        {
+          "name": "Festival De Ritmo",
+          "artist": "Dave Weckl, Eric Marienthal",
+          "ms": 290533
+        },
+        {
+          "name": "New Song",
+          "artist": "Måneskin",
+          "ms": 213720
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Damiano David",
           "genres": []
         }
       ]
