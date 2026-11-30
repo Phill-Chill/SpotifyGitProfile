@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-20T07:36:39.412335+00:00",
-      "now_playing": {
-        "title": "Cinnamon (feat. Albert Hammond Jr)",
-        "artist": "Damiano David, Albert Hammond Jr",
-        "album": "FUNNY little FEARS (DREAMS)",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738d61faf22820050ba330b2a3"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Royal Blood",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-20T16:40:39.084953+00:00",
       "now_playing": {
         "title": "Tarde Demais - Live",
@@ -1689,6 +1631,64 @@
         "artist": "Friday Pilots Club",
         "album": "Nowhere",
         "image_url": "https://i.scdn.co/image/ab67616d0000b2737374225d607f66c2c9488c64"
+      },
+      "top_tracks": [
+        {
+          "name": "Hurricane",
+          "artist": "I Prevail",
+          "ms": 223173
+        },
+        {
+          "name": "My Medicine - Single Version",
+          "artist": "The Pretty Reckless",
+          "ms": 193986
+        },
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "Festival De Ritmo",
+          "artist": "Dave Weckl, Eric Marienthal",
+          "ms": 290533
+        },
+        {
+          "name": "Hush",
+          "artist": "Muse, Ellie Goulding",
+          "ms": 235743
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Royal Blood",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-11-30T01:33:48.258639+00:00",
+      "now_playing": {
+        "title": "Pra Sempre Com Você - Ao Vivo",
+        "artist": "Jorge & Mateus",
+        "album": "Como. Sempre Feito. Nunca (Ao Vivo)",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2736871f3c5c8238f18a9ba88f7"
       },
       "top_tracks": [
         {
