@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-21T03:49:12.990664+00:00",
-      "now_playing": {
-        "title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
-        "artist": "USHER, Pitbull",
-        "album": "Raymond v Raymond (Expanded Edition)",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b27386b0c9728ad3ed338eaeea79"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Royal Blood",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-21T12:04:39.175257+00:00",
       "now_playing": {
         "title": "DJ Got Us Fallin' In Love (feat. Pitbull)",
@@ -1736,6 +1678,64 @@
         },
         {
           "name": "Damiano David",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-01T15:49:13.184505+00:00",
+      "now_playing": {
+        "title": "Esqueci Você - Ao Vivo",
+        "artist": "Henrique & Diego",
+        "album": "Tempo Certo (Ao Vivo em Campo Grande)",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2730f91729d8550f80bccccdd5a"
+      },
+      "top_tracks": [
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "My Medicine - Single Version",
+          "artist": "The Pretty Reckless",
+          "ms": 193986
+        },
+        {
+          "name": "New Song",
+          "artist": "Måneskin",
+          "ms": 213720
+        },
+        {
+          "name": "Hurricane",
+          "artist": "I Prevail",
+          "ms": 223173
+        },
+        {
+          "name": "Immortale (feat. Vegas Jones)",
+          "artist": "Måneskin, Vegas Jones",
+          "ms": 151186
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        },
+        {
+          "name": "Damiano David",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
           "genres": []
         }
       ]
