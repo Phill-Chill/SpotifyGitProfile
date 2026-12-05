@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-23T02:12:17.189933+00:00",
-      "now_playing": {
-        "title": "Heavy Is the Crown",
-        "artist": "Linkin Park",
-        "album": "From Zero",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2738be9eeb8f19696ef2fd3b6b4"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Royal Blood",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-23T10:59:46.435431+00:00",
       "now_playing": {
         "title": "Costa del Soul",
@@ -1689,6 +1631,64 @@
         "artist": "Finger Eleven",
         "album": "Life Turns Electric (BonusTrack Version)",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27357b55f0ee87d2d627d3795c2"
+      },
+      "top_tracks": [
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "New Song",
+          "artist": "Måneskin",
+          "ms": 213720
+        },
+        {
+          "name": "Immortale (feat. Vegas Jones)",
+          "artist": "Måneskin, Vegas Jones",
+          "ms": 151186
+        },
+        {
+          "name": "Wild Child",
+          "artist": "The Black Keys",
+          "ms": 164866
+        },
+        {
+          "name": "LA PAURA DEL BUIO",
+          "artist": "Måneskin",
+          "ms": 209786
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "Damiano David",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-05T17:43:53.860537+00:00",
+      "now_playing": {
+        "title": "I'm Ready",
+        "artist": "Jaden",
+        "album": "Marvel’s Spider-Man: Miles Morales (Original Video Game Soundtrack)",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b2736094c28a79dc47837fd269d9"
       },
       "top_tracks": [
         {
