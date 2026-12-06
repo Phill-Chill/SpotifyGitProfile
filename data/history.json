@@ -1,64 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-24T06:42:51.787865+00:00",
-      "now_playing": {
-        "title": "Pra Ter O Seu Amor - Live In Sao Paulo / 2010",
-        "artist": "Jorge & Mateus",
-        "album": "Aí Já Era...",
-        "image_url": "https://i.scdn.co/image/ab67616d0000b2733ac295b6002fe88e8ef4e7ce"
-      },
-      "top_tracks": [
-        {
-          "name": "My Medicine - Single Version",
-          "artist": "The Pretty Reckless",
-          "ms": 193986
-        },
-        {
-          "name": "Hurricane",
-          "artist": "I Prevail",
-          "ms": 223173
-        },
-        {
-          "name": "Festival De Ritmo",
-          "artist": "Dave Weckl, Eric Marienthal",
-          "ms": 290533
-        },
-        {
-          "name": "Hush",
-          "artist": "Muse, Ellie Goulding",
-          "ms": 235743
-        },
-        {
-          "name": "Bad Things",
-          "artist": "I Prevail",
-          "ms": 228260
-        }
-      ],
-      "top_artists": [
-        {
-          "name": "Måneskin",
-          "genres": []
-        },
-        {
-          "name": "Muse",
-          "genres": []
-        },
-        {
-          "name": "Jorge & Mateus",
-          "genres": []
-        },
-        {
-          "name": "The Pretty Reckless",
-          "genres": []
-        },
-        {
-          "name": "Royal Blood",
-          "genres": []
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-24T18:36:45.820443+00:00",
       "now_playing": {
         "title": "Don't Threaten Me with a Good Time",
@@ -1689,6 +1631,64 @@
         "artist": "Jorge & Mateus",
         "album": "A Hora É Agora (Ao Vivo Em Jurerê)",
         "image_url": "https://i.scdn.co/image/ab67616d0000b27340a6f202ed07fff84d806a2f"
+      },
+      "top_tracks": [
+        {
+          "name": "Beautiful Things",
+          "artist": "Benson Boone",
+          "ms": 180304
+        },
+        {
+          "name": "New Song",
+          "artist": "Måneskin",
+          "ms": 213720
+        },
+        {
+          "name": "Immortale (feat. Vegas Jones)",
+          "artist": "Måneskin, Vegas Jones",
+          "ms": 151186
+        },
+        {
+          "name": "Wild Child",
+          "artist": "The Black Keys",
+          "ms": 164866
+        },
+        {
+          "name": "LA PAURA DEL BUIO",
+          "artist": "Måneskin",
+          "ms": 209786
+        }
+      ],
+      "top_artists": [
+        {
+          "name": "Måneskin",
+          "genres": []
+        },
+        {
+          "name": "Jorge & Mateus",
+          "genres": []
+        },
+        {
+          "name": "Damiano David",
+          "genres": []
+        },
+        {
+          "name": "The Pretty Reckless",
+          "genres": []
+        },
+        {
+          "name": "Muse",
+          "genres": []
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T15:12:22.253488+00:00",
+      "now_playing": {
+        "title": "Manhã De Carnaval",
+        "artist": "Toquinho, Paulinho Nogueira",
+        "album": "Toquinho e Paulinho Nogueira",
+        "image_url": "https://i.scdn.co/image/ab67616d0000b273375ebceb230e91e847c747d2"
       },
       "top_tracks": [
         {
